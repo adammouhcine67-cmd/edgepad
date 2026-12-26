@@ -1,1 +1,1 @@
-{"version": "3.4", "build": 7, "url": "https://adammouhcine67-cmd.github.io/edgepad/EdgePad.zip", "notes": "Fixes the brightness sign popping up by itself when macOS adjusts brightness automatically."}
+{"version": "3.5", "build": 8, "url": "https://adammouhcine67-cmd.github.io/edgepad/EdgePad.zip", "notes": "Gets EdgePad ready for Apple notarization, so a future update can remove the security warning."}
