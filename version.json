@@ -1,1 +1,1 @@
-{"version": "3.3", "build": 6, "url": "https://adammouhcine67-cmd.github.io/edgepad/EdgePad.zip", "notes": "New setup on first launch: choose each feature you want. Your macOS Dock stays unless you choose otherwise."}
+{"version": "3.4", "build": 7, "url": "https://adammouhcine67-cmd.github.io/edgepad/EdgePad.zip", "notes": "Fixes the brightness sign popping up by itself when macOS adjusts brightness automatically."}
